@@ -3,7 +3,7 @@
 - **Cập nhật lần cuối:** 2026-12-20
 - **Đường dẫn:** `D:\spaceship\space ship`
 - **Engine:** Unity `6000.4.6f1` (URP 2D)
-- **Quản lý phiên bản:** Git nhánh `main` (đã khởi tạo `.gitignore` chuẩn Unity, chờ nối remote GitHub)
+- **Quản lý phiên bản:** Git nhánh `main` — đã đồng bộ lên GitHub: `https://github.com/tranhuulong21-byte/spaceship-unity`
 - **Scene chính:** `Assets/Scenes/SampleScene.unity` *(có bản recovery `Assets/_Recovery/GamePlay.unity`)*
 - **Gói asset đã dùng:** `2D Pixel Spaceship - Two Small Ships`, `2D Space Kit`
 
